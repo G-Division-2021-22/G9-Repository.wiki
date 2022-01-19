@@ -31,5 +31,8 @@ step 1:prepare a list of design objectives
 |1|Machine should be Automatic|
 |2|machine should be portable|
 |3|machine should be use-friendly|
+# Problem defination version 2.1
+### Design automatic rangoli machine,which should be able to put rangoli in accurate and hygenic manner,it should be portable and use-friendly
+  
 
 
