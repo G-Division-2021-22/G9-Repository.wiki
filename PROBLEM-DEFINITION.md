@@ -35,18 +35,22 @@ step 1:prepare a list of design objectives
  Design automatic rangoli machine,which should be able to put rangoli in accurate and hygenic manner,it should be portable and use-friendly
 
 ## 1.4  IDENTIFY CONSTRAINTS
+***
 |Sl.NO|CONSTRAINTS|
 |-----|-----------|
 |1|The weight of the system should be less then or equal to 5/6kg
-|2|The dimensions of the system should be 2ftx2ftx2ft	
+|2|The dimensions of the system should be 4 cubic ft	
 |3|The cost of the machine should not more than Rs 1000/-
 |4|The size of dots should be min 5x5 and max 10x10
 |5|There should be min 4 and max 21 dots per design
 |6|The max rangoil power used for  1 design in 200 gm
-|7|The robot should work for 2hr continuoslu
+|7|The robot should work for 2hr continously 
 
 
 ### 1.5 ESTABLISH FUNCTION
+
+***
+
 |SL.NO|FUNCTION|
 |-----|-------|
 |1|The machine should draw various designs using rangoil
@@ -57,8 +61,7 @@ step 1:prepare a list of design objectives
 |6|It should detect the amount of rangoil left in bottle
 |7|It should indicate ones the darwaing is complected
 
-|😁|
-|---|
+|😁|👍|
+|---|--|
   
-
 
