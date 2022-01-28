@@ -19,3 +19,13 @@
 ***
 ### DESIGN.1
 ![](https://i.postimg.cc/tJ0YZn4W/Adobe-Scan-Jan-27-2022-1-1.jpg)
+
+***
+### DESIGN.2
+![](https://i.postimg.cc/HsgJrTPT/Adobe-Scan-28-Jan-2022-1.jpg)
+
+***
+### DESING.3
+![](https://i.postimg.cc/SQz8XTSf/Adobe-Scan-28-Jan-2022-1-1.jpg)
+
+
