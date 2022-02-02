@@ -45,7 +45,11 @@ step 1:prepare a list of design objectives
 |5|There should be min 4 and max 21 dots per design
 |6|The max rangoil power used for  1 design in 200 gm
 |7|The robot should work for 2hr continously 
-
+ 
+## Problem definition 
+The weight of the system should be less then or equal to 5/6kg and The dimensions of the system should be 4 cubic ft,the cost of the machine should not more than Rs 1000/-
+Also size of dots should be min 5x5 and max 10x10,There should be min 4 and max 21 dots per design,And max rangoil power used for 1 design in 200 gm
+	
 
 ### 1.5 ESTABLISH FUNCTION
 
