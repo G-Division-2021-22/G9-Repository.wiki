@@ -63,7 +63,7 @@ Also size of dots should be min 5x5 and max 10x10,There should be min 4 and max 
 |4|Indicate the commencement of the system
 |5|The rangoli powder should be stored in a bottle tightly toensure non leakage
 |6|It should detect the amount of rangoli left in bottle
-|7|It should indicate ones the drawing is complected
+|7|It should indicate ones the drawing is completed
 
 |😁|👍|
 |---|--|
