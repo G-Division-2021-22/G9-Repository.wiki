@@ -41,12 +41,12 @@
 |-----------------|---------|------|-------|-------|-----------|
 |Aesthetic|6|+|Datum|-|-|
 |Cost|5|-|Datum|+|+|
-|Safety|8|+|Datum|-|+|
+|Safety|8|+|Datum|.|+|
 |Maintenance|8|-|Datum|+|-|
 |Easy to use|7|+|Datum|-|+|
-|+score||3||2|3|
-|-Score||2||3|2|
-|total|34|5||5|5|
+|+score||21||13|20|
+|-Score||-13||-13|-14|
+|total|34|8||0|6|
 
 
 
