@@ -31,5 +31,17 @@
 ***
 ### DESIGN.4
 ![](https://i.postimg.cc/BZrkz4Bb/IMG-20220129-WA0002.jpg)
+## Pugh chart
+|Design objectives|Weightage|Sushil|Prajwal|Anupama|Mallikarjun|
+|-----------------|---------|------|-------|-------|-----------|
+|Aesthetic|6|+|Datum|-|-|
+|Cost|5|-|Datum|+|+|
+|Safety|8|+|Datum|-|+|
+|Maintenance|8|-|Datum|+|-|
+|Easy to use|7|+|Datum|-|+|
+|+score||3|2|3|
+|-Score||2|3|2|
+|total|34|5||5|5|
+
 
 
