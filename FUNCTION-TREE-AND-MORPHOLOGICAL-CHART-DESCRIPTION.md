@@ -36,7 +36,6 @@
 ### DESIGN.5
 ![](https://github.com/G-Division-2021-22/G9-Repository/blob/main/fbb3f26d-87e4-449d-af5a-e8f0ff0d2959.jpg?raw=true)
 
-
 ## Pugh chart
 |Design objectives|Weightage|Sushil|Prajwal|Anupama|Mallikarjun|
 |-----------------|---------|------|-------|-------|-----------|
