@@ -39,8 +39,8 @@
 |Safety|8|+|Datum|-|+|
 |Maintenance|8|-|Datum|+|-|
 |Easy to use|7|+|Datum|-|+|
-|+score||3|2|3|
-|-Score||2|3|2|
+|+score||3||2|3|
+|-Score||2||3|2|
 |total|34|5||5|5|
 
 
