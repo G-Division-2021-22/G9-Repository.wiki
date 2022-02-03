@@ -14,6 +14,8 @@ In ganesh chaturthi festival the department of that eve told some people to put 
 |7|Should rangoli contain multicolour or single colour?|Rangoli must contain multicolour	|Constraint|
 |8|What should be the thickness of the rangoli?|4mm|Constraint|
 |9|Should it be eco-friendly?|yes|Objective|
+|10|Should machine draw the various designs or only limited design?|The machine should draw various designs using rangoli|functions|
+|11|Should machine draw dotted or free hand design?|The machine should draw freehand and dotted designs|functions|
 
 ### 1.2 Basic Survey and requirement
 ***
