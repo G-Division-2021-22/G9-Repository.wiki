@@ -43,12 +43,12 @@ step 1:prepare a list of design objectives
 |3|The cost of the machine should not more than Rs 1000/-
 |4|The size of dots should be min 5x5 and max 10x10
 |5|There should be min 4 and max 21 dots per design
-|6|The max rangoil power used for  1 design in 200 gm
+|6|The max rangoli power used for  1 design in 200 gm
 |7|The robot should work for 2hr continously 
  
 ## Problem definition 
 The weight of the system should be less then or equal to 5/6kg and The dimensions of the system should be 4 cubic ft,the cost of the machine should not more than Rs 1000/-
-Also size of dots should be min 5x5 and max 10x10,There should be min 4 and max 21 dots per design,And max rangoil power used for 1 design in 200 gm
+Also size of dots should be min 5x5 and max 10x10,There should be min 4 and max 21 dots per design,And max rangoli power used for 1 design in 200 gm
 	
 
 ### 1.5 ESTABLISH FUNCTION
@@ -57,13 +57,13 @@ Also size of dots should be min 5x5 and max 10x10,There should be min 4 and max 
 
 |SL.NO|FUNCTION|
 |-----|-------|
-|1|The machine should draw various designs using rangoil
+|1|The machine should draw various designs using rangoli
 |2|The machine should draw freehand and dotted designs
-|3|The machine should not smudge the already draw rangoil desing while drawing overlappig figures
+|3|The machine should not smudge the already draw rangoli design while drawing overlapping figures
 |4|Indicate the commencement of the system
-|5|The rangoil powder should be stored in a bottle tightly toensure non leakage
-|6|It should detect the amount of rangoil left in bottle
-|7|It should indicate ones the darwaing is complected
+|5|The rangoli powder should be stored in a bottle tightly toensure non leakage
+|6|It should detect the amount of rangoli left in bottle
+|7|It should indicate ones the drawing is complected
 
 |😁|👍|
 |---|--|
