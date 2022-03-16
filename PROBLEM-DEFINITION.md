@@ -9,7 +9,7 @@ In ganesh chaturthi festival the department of that eve told some people to put 
 |2|What should be the maximum weight of the machine?|should be atleast 5(or)6kg|Constraint|
 |3|Is machine should be portable or fixed?|It should be portable|Objective|
 |4|How much time should machine work per minute?|It should work minimum 2hrs continuously|	Constraint|
-|5|What should be the budget of machine?|budget is Rs1000|Constraint|
+|5|What should be the budget of machine?|budget is Rs8000|Constraint|
 |6|what should be dimension of the machine?|dimension of the machine 2 cubic ft|Constraint|
 |7|Should rangoli contain multicolour or single colour?|Rangoli must contain multicolour	|Constraint|
 |8|What should be the thickness of the rangoli?|4mm|Constraint|
@@ -23,7 +23,7 @@ In ganesh chaturthi festival the department of that eve told some people to put 
 |-----|------------------------|------------|
 |1.|Weight of machine|should be atleast 5(or)6kg minimum|
 |2.|portable machine|easy to carry and transportable|
-|3.|Budjet of machine|machine should be designed within Rs1000 of budget|
+|3.|Budget of machine|machine should be designed within Rs8000 of budget|
 |4.|Working hours of machine|The should work minimum for 2hrs|
 ##  1.3 Identifying Client's Objective
 step 1:prepare a list of design objectives
@@ -42,7 +42,7 @@ step 1:prepare a list of design objectives
 |-----|-----------|
 |1|The weight of the system should be less then or equal to 5/6kg
 |2|The dimensions of the system should be 2 cubic ft	
-|3|The cost of the machine should not more than Rs 1000/-
+|3|The cost of the machine should not more than Rs 8000/-
 |4|The size of dots should be min 5x5 and max 10x10
 |5|There should be min 4 and max 21 dots per design
 |6|The max rangoli power used for  1 design in 200 gm
@@ -57,7 +57,7 @@ Also size of dots should be min 5x5 and max 10x10,There should be min 4 and max 
 
 ***
 
-|SL.NO|FUNCTION|
+|SI.NO|FUNCTION|
 |-----|-------|
 |1|The machine should draw various designs using rangoli
 |2|The machine should draw  dotted designs
