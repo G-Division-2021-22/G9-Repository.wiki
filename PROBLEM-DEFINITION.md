@@ -10,12 +10,12 @@ In ganesh chaturthi festival the department of that eve told some people to put 
 |3|Is machine should be portable or fixed?|It should be portable|Objective|
 |4|How much time should machine work per minute?|It should work minimum 2hrs continuously|	Constraint|
 |5|What should be the budget of machine?|budget is Rs1000|Constraint|
-|6|what should be dimension of the machine?|dimension of the machine 4 cubic ft|Constraint|
+|6|what should be dimension of the machine?|dimension of the machine 2 cubic ft|Constraint|
 |7|Should rangoli contain multicolour or single colour?|Rangoli must contain multicolour	|Constraint|
 |8|What should be the thickness of the rangoli?|4mm|Constraint|
 |9|Should it be eco-friendly?|yes|Objective|
 |10|Should machine draw the various designs or only limited design?|The machine should draw various designs using rangoli|functions|
-|11|Should machine draw dotted or free hand design?|The machine should draw freehand and dotted designs|functions|
+|11|Should machine draw dotted or free hand design?|The machine should draw  dotted designs|functions|
 
 ### 1.2 Basic Survey and requirement
 ***
@@ -41,7 +41,7 @@ step 1:prepare a list of design objectives
 |Sl.NO|CONSTRAINTS|
 |-----|-----------|
 |1|The weight of the system should be less then or equal to 5/6kg
-|2|The dimensions of the system should be 4 cubic ft	
+|2|The dimensions of the system should be 2 cubic ft	
 |3|The cost of the machine should not more than Rs 1000/-
 |4|The size of dots should be min 5x5 and max 10x10
 |5|There should be min 4 and max 21 dots per design
@@ -49,7 +49,7 @@ step 1:prepare a list of design objectives
 |7|The robot should work for 2hr continously 
  
 ## Problem definition 
-The weight of the system should be less then or equal to 5/6kg and The dimensions of the system should be 4 cubic ft,the cost of the machine should not more than Rs 1000/-
+The weight of the system should be less then or equal to 5/6kg and The dimensions of the system should be 4 cubic ft,the cost of the machine should not more than Rs 10000/-
 Also size of dots should be min 5x5 and max 10x10,There should be min 4 and max 21 dots per design,And max rangoli power used for 1 design in 200 gm
 	
 
@@ -60,10 +60,10 @@ Also size of dots should be min 5x5 and max 10x10,There should be min 4 and max 
 |SL.NO|FUNCTION|
 |-----|-------|
 |1|The machine should draw various designs using rangoli
-|2|The machine should draw freehand and dotted designs
+|2|The machine should draw  dotted designs
 |3|The machine should not smudge the already draw rangoli design while drawing overlapping figures
 |4|Indicate the commencement of the system
-|5|The rangoli powder should be stored in a bottle tightly toensure non leakage
+|5|The rangoli powder should be stored in a bottle tightly to ensure non leakage
 |6|It should detect the amount of rangoli left in bottle
 |7|It should indicate ones the drawing is completed
 
