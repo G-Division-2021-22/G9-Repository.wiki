@@ -1,7 +1,7 @@
 
 # Automatic Rangoli Machine 
 ### Need statement
-In ganesh chaturthi festival the department of that program told some people to put rangoli but because of the crowd the department of the program told to make automatic rangoli machine
+In ganesh chaturthi festival, Department of the fest told some people to put rangoli but because of the crowd the department of the fest told to make automatic rangoli machine
 ****
 |SI.No|Questions|Answers|Objective/Function/Constraint|
 |-----|---------|-------|------------------------------|
