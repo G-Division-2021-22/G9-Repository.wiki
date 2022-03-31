@@ -12,7 +12,7 @@ In ganesh chaturthi festival, Department of the fest told some people to put ran
 |5|What should be the budget of machine?|budget is Rs8000|Constraint|
 |6|what should be dimension of the machine?|dimension of the machine 2 cubic ft|Constraint|
 |7|Should rangoli contain multicolour or single colour?|Rangoli must contain multicolour	|Constraint|
-|8|What should be the thickness of the rangoli?|4mm|Constraint|
+|8|What should be the thickness of the rangoli?|0.5cm^2|Constraint|
 |9|Should it be eco-friendly?|yes|Objective|
 |10|Should machine draw the various designs or only limited design?|The machine should draw various designs using rangoli|functions|
 |11|Should machine draw dotted or free hand design?|The machine should draw  dotted designs|functions|
@@ -47,7 +47,7 @@ step 1:prepare a list of design objectives
 |5|There should be min 4 and max 21 dots per design
 |6|The max rangoli power used for  1 design in 200 gm
 |7|The robot should work for 2hr continously 
-|8|the size of dotted rangoli is 0.5cm^2
+|8|the thickness of rangoli is 0.5cm^2
  
 ## Problem definition 
 The weight of the system should be less than or equal to 5/6kg and The dimensions of the system should be 4 cubic ft,the cost of the machine should not more than Rs 10000/-
