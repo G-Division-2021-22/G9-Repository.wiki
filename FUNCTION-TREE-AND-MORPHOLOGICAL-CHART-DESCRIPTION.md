@@ -28,12 +28,10 @@
 ### DESING.3
 ![](https://i.postimg.cc/SQz8XTSf/Adobe-Scan-28-Jan-2022-1-1.jpg)
 
-***
-### DESIGN.4
-![](https://github.com/G-Division-2021-22/G9-Repository/blob/main/246bda15-5480-4068-ac8e-b02f9d1a5b9d.jpg?raw=true)
+
 
 ***
-### DESIGN.5
+### DESIGN.4
 ![](https://github.com/G-Division-2021-22/G9-Repository/blob/main/fbb3f26d-87e4-449d-af5a-e8f0ff0d2959.jpg?raw=true)
 
 ## Pugh chart
